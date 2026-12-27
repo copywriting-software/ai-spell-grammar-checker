@@ -1,0 +1,58 @@
+# Spell Check, Synonyms & AI Rewrite Inside Any
+
+> Fix typos, swap synonyms, and AI-rewrite emails or prompts right inside Gmail, ChatGPT, Salesforce, and Zendesk without slowing Chrome.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/lhfmlnmpomkeehcmfhjoebjgpngbakfn?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=copywriting-software__ai-spell-grammar-checker
+- Guides & Directory: https://copywriting-software.github.io/ai-spell-grammar-checker/
+- Alternatives Hub: https://copywriting-software.github.io/ai-spell-grammar-checker/compare/
+- GitHub Repository: https://github.com/copywriting-software/ai-spell-grammar-checker
+- Sitemap: https://copywriting-software.github.io/ai-spell-grammar-checker/sitemap.xml
+
+## Alternatives & comparisons
+- [Fast, Lightweight Alternative to Grammarly for Chrome](https://copywriting-software.github.io/ai-spell-grammar-checker/compare/grammarly-alternative/)
+- [SpellBlitz vs LanguageTool for Everyday Web Apps](https://copywriting-software.github.io/ai-spell-grammar-checker/compare/languagetool-alternative/)
+- [SpellBlitz vs QuillBot for Inline Rewriting](https://copywriting-software.github.io/ai-spell-grammar-checker/compare/quillbot-extension-alternative/)
+- [SpellBlitz vs Wordtune](https://copywriting-software.github.io/ai-spell-grammar-checker/compare/wordtune-alternative/)
+
+## Popular entity guides
+- [Fast AI Spell Checker & Grammar Fix for Salesforce](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/salesforce/)
+- [Fast AI Spell Checker & Grammar Fix for HubSpot](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/hubspot/)
+- [Fast AI Spell Checker & Grammar Fix for Zendesk](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/zendesk/)
+- [Fast AI Spell Checker & Grammar Fix for Jira](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/jira/)
+- [Fast AI Spell Checker & Grammar Fix for Confluence](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/confluence/)
+- [Fast AI Spell Checker & Grammar Fix for Notion](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/notion/)
+- [Fast AI Spell Checker & Grammar Fix for Outlook Web](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/outlook-web/)
+- [Fast AI Spell Checker & Grammar Fix for ServiceNow](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/servicenow/)
+- [Fast AI Spell Checker & Grammar Fix for Intercom](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/intercom/)
+- [Fast AI Spell Checker & Grammar Fix for Freshdesk](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/freshdesk/)
+- [Fast AI Spell Checker & Grammar Fix for Linear](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/linear/)
+- [Fast AI Spell Checker & Grammar Fix for Asana](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/asana/)
+- [Fast AI Spell Checker & Grammar Fix for Monday.com](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/monday-com/)
+- [Fast AI Spell Checker & Grammar Fix for Trello](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/trello/)
+- [Fast AI Spell Checker & Grammar Fix for ClickUp](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/clickup/)
+- [Fast AI Spell Checker & Grammar Fix for Airtable](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/airtable/)
+- [Fast AI Spell Checker & Grammar Fix for Pipedrive](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/pipedrive/)
+- [Fast AI Spell Checker & Grammar Fix for Zoho CRM](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/zoho-crm/)
+- [Fast AI Spell Checker & Grammar Fix for Slack Web](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/slack-web/)
+- [Fast AI Spell Checker & Grammar Fix for Discord Web](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/discord-web/)
+- [Fast AI Spell Checker & Grammar Fix for LinkedIn](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/linkedin/)
+- [Fast AI Spell Checker & Grammar Fix for Gmail](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/gmail/)
+- [Fast AI Spell Checker & Grammar Fix for ChatGPT](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/chatgpt/)
+- [Fast AI Spell Checker & Grammar Fix for Claude](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/claude/)
+- [Fast AI Spell Checker & Grammar Fix for Perplexity](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/perplexity/)
+- [Fast AI Spell Checker & Grammar Fix for Shopify Admin](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/shopify-admin/)
+- [Fast AI Spell Checker & Grammar Fix for WordPress Gutenberg](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/wordpress-gutenberg/)
+- [Fast AI Spell Checker & Grammar Fix for Webflow](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/webflow/)
+- [Fast AI Spell Checker & Grammar Fix for Ghost CMS](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/ghost-cms/)
+- [Fast AI Spell Checker & Grammar Fix for Substack](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/substack/)
+- [Fast AI Spell Checker & Grammar Fix for Medium](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/medium/)
+- [Fast AI Spell Checker & Grammar Fix for GitHub](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/github/)
+- [Fast AI Spell Checker & Grammar Fix for GitLab](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/gitlab/)
+- [Fast AI Spell Checker & Grammar Fix for Figma](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/figma/)
+- [Fast AI Spell Checker & Grammar Fix for Canva](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/canva/)
+- [Fast AI Spell Checker & Grammar Fix for Help Scout](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/help-scout/)
+- [Fast AI Spell Checker & Grammar Fix for Front](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/front/)
+- [Fast AI Spell Checker & Grammar Fix for Gorgias](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/gorgias/)
+- [Fast AI Spell Checker & Grammar Fix for Attio](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/attio/)
+- [Fast AI Spell Checker & Grammar Fix for Close CRM](https://copywriting-software.github.io/ai-spell-grammar-checker/grammar-check-for/close-crm/)

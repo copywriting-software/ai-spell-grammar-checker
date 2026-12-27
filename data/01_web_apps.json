@@ -1,0 +1,227 @@
+[
+  {
+    "web_app": "Salesforce",
+    "category": "CRM",
+    "app_pain_point": "Heavy CRM editors lag when running bloated grammar extensions"
+  },
+  {
+    "web_app": "HubSpot",
+    "category": "CRM",
+    "app_pain_point": "Deal notes, email sequences & rich-text marketing editors"
+  },
+  {
+    "web_app": "Zendesk",
+    "category": "Support",
+    "app_pain_point": "Ticket reply boxes need zero-lag spellcheck & instant polite rewrites"
+  },
+  {
+    "web_app": "Jira",
+    "category": "Dev / PM",
+    "app_pain_point": "Rich-text ticket comments, Markdown blocks & acceptance criteria"
+  },
+  {
+    "web_app": "Confluence",
+    "category": "Docs / Wiki",
+    "app_pain_point": "Long team specs where heavy extensions freeze scrolling"
+  },
+  {
+    "web_app": "Notion",
+    "category": "Workspace",
+    "app_pain_point": "Block-based editors often clash with intrusive Grammarly overlays"
+  },
+  {
+    "web_app": "Outlook Web",
+    "category": "Email",
+    "app_pain_point": "Corporate webmail reply boxes & thread formatting"
+  },
+  {
+    "web_app": "ServiceNow",
+    "category": "ITSM",
+    "app_pain_point": "Incident tickets and knowledge base editors"
+  },
+  {
+    "web_app": "Intercom",
+    "category": "Support",
+    "app_pain_point": "Live chat composer where latency hurts response times"
+  },
+  {
+    "web_app": "Freshdesk",
+    "category": "Support",
+    "app_pain_point": "Agent ticket replies and canned response customization"
+  },
+  {
+    "web_app": "Linear",
+    "category": "Dev / PM",
+    "app_pain_point": "Fast issue trackers need a lightweight AI grammar helper"
+  },
+  {
+    "web_app": "Asana",
+    "category": "Project Mgmt",
+    "app_pain_point": "Task descriptions and status update threads"
+  },
+  {
+    "web_app": "Monday.com",
+    "category": "Project Mgmt",
+    "app_pain_point": "Board updates and client-facing comments"
+  },
+  {
+    "web_app": "Trello",
+    "category": "Project Mgmt",
+    "app_pain_point": "Card comments and checklist notes"
+  },
+  {
+    "web_app": "ClickUp",
+    "category": "Project Mgmt",
+    "app_pain_point": "Docs, tasks, and sprint summaries"
+  },
+  {
+    "web_app": "Airtable",
+    "category": "Database",
+    "app_pain_point": "Long-text cells and interface form inputs"
+  },
+  {
+    "web_app": "Pipedrive",
+    "category": "CRM",
+    "app_pain_point": "Sales follow-up emails and activity logs"
+  },
+  {
+    "web_app": "Zoho CRM",
+    "category": "CRM",
+    "app_pain_point": "Lead notes, quotes, and email templates"
+  },
+  {
+    "web_app": "Slack Web",
+    "category": "Messaging",
+    "app_pain_point": "Quick thread polishing without modal bloat"
+  },
+  {
+    "web_app": "Discord Web",
+    "category": "Messaging",
+    "app_pain_point": "Community updates and mod replies"
+  },
+  {
+    "web_app": "LinkedIn",
+    "category": "Social / Jobs",
+    "app_pain_point": "InMail outreach, posts, and comment replies"
+  },
+  {
+    "web_app": "Gmail",
+    "category": "Email",
+    "app_pain_point": "Fast email spellcheck + AI tone rewrite"
+  },
+  {
+    "web_app": "ChatGPT",
+    "category": "AI Prompting",
+    "app_pain_point": "Polish prompts and remove typos before submitting"
+  },
+  {
+    "web_app": "Claude",
+    "category": "AI Prompting",
+    "app_pain_point": "Clean up long prompt instructions inside textarea"
+  },
+  {
+    "web_app": "Perplexity",
+    "category": "AI Search",
+    "app_pain_point": "Refine search queries and follow-up prompts"
+  },
+  {
+    "web_app": "Shopify Admin",
+    "category": "Ecommerce",
+    "app_pain_point": "Product descriptions, meta tags & customer replies"
+  },
+  {
+    "web_app": "WordPress Gutenberg",
+    "category": "CMS",
+    "app_pain_point": "Block editor posts without slowing down WP Admin"
+  },
+  {
+    "web_app": "Webflow",
+    "category": "CMS",
+    "app_pain_point": "Designer text blocks and CMS item fields"
+  },
+  {
+    "web_app": "Ghost CMS",
+    "category": "CMS",
+    "app_pain_point": "Newsletter drafting and blog proofreading"
+  },
+  {
+    "web_app": "Substack",
+    "category": "Publishing",
+    "app_pain_point": "Longform newsletters and subscriber emails"
+  },
+  {
+    "web_app": "Medium",
+    "category": "Publishing",
+    "app_pain_point": "Story drafts and responses"
+  },
+  {
+    "web_app": "GitHub",
+    "category": "Dev Tools",
+    "app_pain_point": "Pull request descriptions, issues & release notes"
+  },
+  {
+    "web_app": "GitLab",
+    "category": "Dev Tools",
+    "app_pain_point": "Merge request reviews and wiki pages"
+  },
+  {
+    "web_app": "Figma",
+    "category": "Design",
+    "app_pain_point": "Comment threads and FigJam notes in Chrome"
+  },
+  {
+    "web_app": "Canva",
+    "category": "Design",
+    "app_pain_point": "Web-based presentation and social text boxes"
+  },
+  {
+    "web_app": "Help Scout",
+    "category": "Support",
+    "app_pain_point": "Shared inbox customer replies"
+  },
+  {
+    "web_app": "Front",
+    "category": "Support",
+    "app_pain_point": "Team email inbox and internal comments"
+  },
+  {
+    "web_app": "Gorgias",
+    "category": "Support",
+    "app_pain_point": "Ecommerce support tickets and macros"
+  },
+  {
+    "web_app": "Attio",
+    "category": "CRM",
+    "app_pain_point": "Modern CRM notes and outreach emails"
+  },
+  {
+    "web_app": "Close CRM",
+    "category": "CRM",
+    "app_pain_point": "Fast sales emails and call summaries"
+  },
+  {
+    "web_app": "Google Docs",
+    "category": "Docs",
+    "app_pain_point": "Inline spellcheck & AI rephrasing alternatives"
+  },
+  {
+    "web_app": "Google Forms",
+    "category": "Forms",
+    "app_pain_point": "Survey question copy and form descriptions"
+  },
+  {
+    "web_app": "Typeform",
+    "category": "Forms",
+    "app_pain_point": "Interactive question wording"
+  },
+  {
+    "web_app": "Reddit",
+    "category": "Community",
+    "app_pain_point": "Long comment drafting without lag"
+  },
+  {
+    "web_app": "Upwork",
+    "category": "Freelance",
+    "app_pain_point": "Winning proposal copy and client messages"
+  }
+]

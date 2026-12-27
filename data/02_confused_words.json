@@ -1,0 +1,202 @@
+[
+  {
+    "word_1": "affect",
+    "word_2": "effect",
+    "quick_rule": "Affect is usually a verb (to influence); effect is usually a noun (the result)."
+  },
+  {
+    "word_1": "their",
+    "word_2": "there vs theyre",
+    "quick_rule": "Their shows possession; there is a place; they're means they are."
+  },
+  {
+    "word_1": "compliment",
+    "word_2": "complement",
+    "quick_rule": "Compliment is praise; complement means something completes or enhances."
+  },
+  {
+    "word_1": "principal",
+    "word_2": "principle",
+    "quick_rule": "Principal is a head/main/sum of money; principle is a fundamental rule."
+  },
+  {
+    "word_1": "stationary",
+    "word_2": "stationery",
+    "quick_rule": "Stationary means not moving; stationery is paper and office supplies."
+  },
+  {
+    "word_1": "ensure",
+    "word_2": "insure",
+    "quick_rule": "Ensure means make certain; insure means financial protection/insurance."
+  },
+  {
+    "word_1": "loose",
+    "word_2": "lose",
+    "quick_rule": "Loose means not tight; lose means to misplace or fail to win."
+  },
+  {
+    "word_1": "advice",
+    "word_2": "advise",
+    "quick_rule": "Advice is a noun; advise is a verb (to recommend)."
+  },
+  {
+    "word_1": "accept",
+    "word_2": "except",
+    "quick_rule": "Accept means receive/agree; except means exclude."
+  },
+  {
+    "word_1": "allusion",
+    "word_2": "illusion",
+    "quick_rule": "Allusion is an indirect reference; illusion is a false perception."
+  },
+  {
+    "word_1": "bare",
+    "word_2": "bear",
+    "quick_rule": "Bare means uncovered; bear means carry/endure or the animal."
+  },
+  {
+    "word_1": "breath",
+    "word_2": "breathe",
+    "quick_rule": "Breath is a noun; breathe is the verb."
+  },
+  {
+    "word_1": "capital",
+    "word_2": "capitol",
+    "quick_rule": "Capital is a city/money/uppercase; capitol is the legislative building."
+  },
+  {
+    "word_1": "cite",
+    "word_2": "site",
+    "quick_rule": "Cite means reference a source; site is a location or website."
+  },
+  {
+    "word_1": "coarse",
+    "word_2": "course",
+    "quick_rule": "Coarse means rough; course is a path, class, or meal."
+  },
+  {
+    "word_1": "council",
+    "word_2": "counsel",
+    "quick_rule": "Council is an assembly; counsel is advice or a lawyer."
+  },
+  {
+    "word_1": "desert",
+    "word_2": "dessert",
+    "quick_rule": "Desert is dry land or abandon; dessert is the sweet dish (two s's)."
+  },
+  {
+    "word_1": "discreet",
+    "word_2": "discrete",
+    "quick_rule": "Discreet means tactful/careful; discrete means separate/distinct."
+  },
+  {
+    "word_1": "elicit",
+    "word_2": "illicit",
+    "quick_rule": "Elicit means draw out a response; illicit means illegal."
+  },
+  {
+    "word_1": "emigrate",
+    "word_2": "immigrate",
+    "quick_rule": "Emigrate is leaving a country; immigrate is entering a country."
+  },
+  {
+    "word_1": "farther",
+    "word_2": "further",
+    "quick_rule": "Farther is physical distance; further is figurative degree or additional."
+  },
+  {
+    "word_1": "fewer",
+    "word_2": "less",
+    "quick_rule": "Fewer is for countable items; less is for uncountable quantities."
+  },
+  {
+    "word_1": "imply",
+    "word_2": "infer",
+    "quick_rule": "Speakers imply (hint); listeners infer (conclude)."
+  },
+  {
+    "word_1": "its",
+    "word_2": "it's",
+    "quick_rule": "Its is possessive; it's is a contraction for it is or it has."
+  },
+  {
+    "word_1": "lead",
+    "word_2": "led",
+    "quick_rule": "Lead is present tense (or the metal); led is the past tense of to lead."
+  },
+  {
+    "word_1": "lie",
+    "word_2": "lay",
+    "quick_rule": "Lie means recline (no object); lay means put something down (needs object)."
+  },
+  {
+    "word_1": "passed",
+    "word_2": "past",
+    "quick_rule": "Passed is the verb (went by); past refers to time or beyond."
+  },
+  {
+    "word_1": "peak",
+    "word_2": "peek",
+    "quick_rule": "Peak is the top/summit; peek is a quick look (pique = arouse interest)."
+  },
+  {
+    "word_1": "personal",
+    "word_2": "personnel",
+    "quick_rule": "Personal means private/individual; personnel means staff/employees."
+  },
+  {
+    "word_1": "precede",
+    "word_2": "proceed",
+    "quick_rule": "Precede means come before; proceed means move forward."
+  },
+  {
+    "word_1": "quiet",
+    "word_2": "quite",
+    "quick_rule": "Quiet means silent; quite means fairly or completely."
+  },
+  {
+    "word_1": "raise",
+    "word_2": "rise",
+    "quick_rule": "Raise takes an object (lift up); rise happens on its own."
+  },
+  {
+    "word_1": "regardless",
+    "word_2": "irregardless",
+    "quick_rule": "Always use regardless: irregardless is nonstandard."
+  },
+  {
+    "word_1": "role",
+    "word_2": "roll",
+    "quick_rule": "Role is a part/function; roll is a cylinder, movement, or list."
+  },
+  {
+    "word_1": "than",
+    "word_2": "then",
+    "quick_rule": "Than is for comparisons; then is for time/sequence."
+  },
+  {
+    "word_1": "to",
+    "word_2": "too",
+    "quick_rule": "To is direction/infinitive; too means also or excessively."
+  },
+  {
+    "word_1": "weather",
+    "word_2": "whether",
+    "quick_rule": "Weather is climate; whether introduces alternatives."
+  },
+  {
+    "word_1": "whose",
+    "word_2": "who's",
+    "quick_rule": "Whose shows possession; who's means who is or who has."
+  },
+  {
+    "word_1": "your",
+    "word_2": "you're",
+    "quick_rule": "Your is possessive; you're means you are."
+  },
+  {
+    "word_1": "i.e",
+    "word_2": "e'g",
+    "quick_rule": "i.e. means 'in other words'; e.g. means 'for example'."
+  }
+]

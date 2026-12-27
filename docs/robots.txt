@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://copywriting-software.github.io/ai-spell-grammar-checker/sitemap.xml
