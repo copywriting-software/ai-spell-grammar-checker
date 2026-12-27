@@ -1,4 +1,4 @@
-# Spell Check, Synonyms & AI Rewrite Inside Any
+# Spell check, synonyms, and AI rewrite in Chrome
 
 > Fix typos, swap synonyms, and AI-rewrite emails or prompts right inside Gmail, ChatGPT, Salesforce, and Zendesk without slowing Chrome.
 
