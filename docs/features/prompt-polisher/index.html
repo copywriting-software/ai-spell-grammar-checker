@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Prompt Spellcheck &amp; Clarity Helper | SpellBlitz</title>
-  <meta name="description" content="Fix typos and tighten messy prompts directly inside ChatGPT, Claude, and Perplexity input boxes." />
+  <meta name="description" content="Clean up typos, vague wording, and run-on instructions inside ChatGPT, Claude, and Gemini prompts so AI tools give sharper answers on the first try." />
   <link rel="canonical" href="https://copywriting-software.github.io/ai-spell-grammar-checker/features/prompt-polisher/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Prompt Spellcheck &amp; Clarity Helper | SpellBlitz" />
-  <meta property="og:description" content="Fix typos and tighten messy prompts directly inside ChatGPT, Claude, and Perplexity input boxes." />
+  <meta property="og:description" content="Clean up typos, vague wording, and run-on instructions inside ChatGPT, Claude, and Gemini prompts so AI tools give sharper answers on the first try." />
   <meta property="og:url" content="https://copywriting-software.github.io/ai-spell-grammar-checker/features/prompt-polisher/" />
   <meta property="og:image" content="https://copywriting-software.github.io/ai-spell-grammar-checker/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=Geist:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SpellBlitz: Spell & AI Grammar","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://copywriting-software.github.io/ai-spell-grammar-checker/","installUrl":"https://chromewebstore.google.com/detail/lhfmlnmpomkeehcmfhjoebjgpngbakfn","downloadUrl":"https://chromewebstore.google.com/detail/lhfmlnmpomkeehcmfhjoebjgpngbakfn","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Lightweight inline spell check, synonyms & AI rewriting for any web app","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"7"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I polish prompts directly inside ChatGPT and Claude?","acceptedAnswer":{"@type":"Answer","text":"Yes. Works right inside browser chat text boxes in Chrome."}},{"@type":"Question","name":"Why do typos matter in AI prompts?","acceptedAnswer":{"@type":"Answer","text":"Usually minor typos are tolerated, though misspelled entity names or vague verbs reduce precision."}},{"@type":"Question","name":"Does it break pasted code snippets?","acceptedAnswer":{"@type":"Answer","text":"No. Highlight only the instructional text you want to tighten."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does it work with voice-dictated prompts?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pairs smoothly with browser voice typing."}},{"@type":"Question","name":"Does it run on Edge and Brave?","acceptedAnswer":{"@type":"Answer","text":"Yes. Compatible with Chromium browsers."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Polish Your ChatGPT &amp; Claude Prompts Before Sending</h1>
-        <p class="lead">Fix typos and tighten messy prompts directly inside ChatGPT, Claude, and Perplexity input boxes.</p>
+        <p class="lead">Clean up typos, vague wording, and run-on instructions inside ChatGPT, Claude, and Gemini prompts so AI tools give sharper answers on the first try.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/lhfmlnmpomkeehcmfhjoebjgpngbakfn?utm_source=github_pages&amp;utm_medium=tool_hero&amp;utm_campaign=copywriting-software__ai-spell-grammar-checker&amp;utm_content=features-prompt-polisher" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Tool</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (7)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Tool</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for SpellBlitz in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Clear prompts get better outputs</h3><p>Typos and missing structure waste follow-up turns. Tightening wording helps models follow constraints accurately.</p></div>
+      <div class="well"><h3>Fix grammar fast</h3><p>Clean up dictated or hurried prompts directly inside your AI chat box before hitting Enter.</p></div>
+      <div class="well"><h3>Keep technical terms intact</h3><p>Preserve code identifiers, flags, file paths, and JSON keys while clarifying surrounding instructions.</p></div>
+      <div class="well"><h3>Saves time on daily workflows</h3><p>Better first-turn clarity means fewer re-prompts and cleaner deliverables.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Quick prompt-polishing checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>State the exact output format you want (bullets, table, JSON, or short email).</li>
+          <li>Remove duplicate qualifiers that pull instructions in two directions.</li>
+          <li>Verify code names, metrics, and constraints stayed untouched after cleanup.</li>
+          <li>Fix spelling on key domain terms so retrieval and reasoning stay sharp.</li>
+          <li>Split unrelated requests into numbered steps.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install SpellBlitz</h3><p>Add SpellBlitz: Spell &amp; AI Grammar free from the <a href="https://chromewebstore.google.com/detail/lhfmlnmpomkeehcmfhjoebjgpngbakfn?utm_source=github_pages&amp;utm_medium=tool_steps-inline&amp;utm_campaign=copywriting-software__ai-spell-grammar-checker&amp;utm_content=features-prompt-polisher" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Fix spelling, find synonyms, and rewrite drafts inside Salesforce, Zendesk, HubSpot, Gmail, and Docs without the lag of heavy proofreading extensions. Includes 45 SaaS editor guides, 40 confused-word rules, and a Python linter.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Can I polish prompts directly inside ChatGPT and Claude?</h3><p>Yes. Works right inside browser chat text boxes in Chrome.</p></div>
+      <div class="faq-item"><h3>Why do typos matter in AI prompts?</h3><p>Usually minor typos are tolerated, though misspelled entity names or vague verbs reduce precision.</p></div>
+      <div class="faq-item"><h3>Does it break pasted code snippets?</h3><p>No. Highlight only the instructional text you want to tighten.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does it work with voice-dictated prompts?</h3><p>Yes. Pairs smoothly with browser voice typing.</p></div>
+      <div class="faq-item"><h3>Does it run on Edge and Brave?</h3><p>Yes. Compatible with Chromium browsers.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../grammar-check-for/salesforce/"><span class="dir-name">Salesforce</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../grammar-check-for/hubspot/"><span class="dir-name">HubSpot</span><span class="dir-meta"></span></a>
